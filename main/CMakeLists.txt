@@ -6,6 +6,9 @@ idf_component_register(
          "demo_button.c"
          "demo_audio.c"
          "demo_battery.c"
+         "demo_pokedex.c"
     INCLUDE_DIRS "."
     REQUIRES bsp
+    EMBED_FILES "assets/pokedex_pikachu_overview.rgb565"
+                "assets/pokedex_pikachu_data.rgb565"
 )
