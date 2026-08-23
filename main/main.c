@@ -18,11 +18,11 @@
 static const char *TAG = "main";
 
 static const demo_entry_t DEMOS[] = {
-    { "Pokedex", demo_pokedex_enter, demo_pokedex_exit, demo_pokedex_key },
-    { "Display", demo_display_enter, demo_display_exit, demo_display_key },
-    { "Button",  demo_button_enter,  demo_button_exit,  demo_button_key  },
-    { "Audio",   demo_audio_enter,   demo_audio_exit,   demo_audio_key   },
-    { "Battery", demo_battery_enter, demo_battery_exit, demo_battery_key },
+    { "Pokedex", demo_pokedex_enter, demo_pokedex_exit, demo_pokedex_key, demo_pokedex_back },
+    { "Display", demo_display_enter, demo_display_exit, demo_display_key, NULL },
+    { "Button",  demo_button_enter,  demo_button_exit,  demo_button_key,  NULL },
+    { "Audio",   demo_audio_enter,   demo_audio_exit,   demo_audio_key,   NULL },
+    { "Battery", demo_battery_enter, demo_battery_exit, demo_battery_key, NULL },
 };
 #define DEMO_COUNT (sizeof(DEMOS) / sizeof(DEMOS[0]))
 
@@ -77,9 +77,18 @@ static void on_key(bsp_btn_t btn, bsp_btn_ev_t ev, void *user) {
     if (!bsp_lvgl_lock(500)) return;
 
     if (s_active >= 0) {
-        if (btn == BSP_BTN_OK && ev == BSP_BTN_LONG) {     // 统一返回
-            DEMOS[s_active].exit();
-            enter_menu();
+        if (btn == BSP_BTN_OK && ev == BSP_BTN_LONG) {     // 长按返回
+            // 若 demo 提供了 back() 钩子,先让它处理一次(用于详情弹回列表等嵌套返回)。
+            // back() 返回 true = demo 已消化这次长按,不退出 demo。
+            // 返回 false 或 back == NULL = 统一退主菜单。
+            bool handled = false;
+            if (DEMOS[s_active].back != NULL) {
+                handled = DEMOS[s_active].back();
+            }
+            if (!handled) {
+                DEMOS[s_active].exit();
+                enter_menu();
+            }
         } else {
             DEMOS[s_active].key(btn, ev);
         }

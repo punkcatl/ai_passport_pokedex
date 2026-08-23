@@ -8,6 +8,12 @@ CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
 # 烧录时按实际探测容量回写镜像头。
 CONFIG_ESPTOOLPY_HEADER_FLASHSIZE_UPDATE=y
 
+# --- 分区表 ---
+# 图鉴 10 张 RGB565 已 ~1.09MB,内嵌 3D 资源会更大,故把 factory 扩到 6MB
+# (0x10000 ~ 0x60FFFF),剩余 ~2MB 给 spiffs storage。
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions_ai_passport.csv"
+
 # --- 控制台:USB-Serial-JTAG(C3 原生 USB,GPIO18/19)---
 # 不用 UART0:其默认 TX=GPIO21 与本板背光引脚冲突。
 CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y

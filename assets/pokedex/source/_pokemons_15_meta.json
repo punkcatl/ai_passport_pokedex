@@ -1,0 +1,267 @@
+[
+  {
+    "no": 1,
+    "slug": "bulbasaur",
+    "name_cn": "妙蛙种子",
+    "name_en": "Bulbasaur",
+    "types_cn": [
+      "草",
+      "毒"
+    ],
+    "types_en": [
+      "grass",
+      "poison"
+    ],
+    "height_m": 0.7,
+    "weight_kg": 6.9,
+    "category": "种子宝可梦",
+    "desc": "从出生的时候开始， 背上就有一颗植物种子。 这颗种子会渐渐地长大。",
+    "accent": null
+  },
+  {
+    "no": 3,
+    "slug": "venusaur",
+    "name_cn": "妙蛙花",
+    "name_en": "Venusaur",
+    "types_cn": [
+      "草",
+      "毒"
+    ],
+    "types_en": [
+      "grass",
+      "poison"
+    ],
+    "height_m": 2.0,
+    "weight_kg": 100.0,
+    "category": "种子宝可梦",
+    "desc": "把太阳的能源当成养分， 开出硕大的花朵。总是 朝着有阳光的地方移动。",
+    "accent": null
+  },
+  {
+    "no": 4,
+    "slug": "charmander",
+    "name_cn": "小火龙",
+    "name_en": "Charmander",
+    "types_cn": [
+      "火"
+    ],
+    "types_en": [
+      "fire"
+    ],
+    "height_m": 0.6,
+    "weight_kg": 8.5,
+    "category": "蜥蜴宝可梦",
+    "desc": "天生喜欢热热的东西。 据说当它被雨淋湿的时候， 尾巴的末端会冒出烟来。",
+    "accent": null
+  },
+  {
+    "no": 6,
+    "slug": "charizard",
+    "name_cn": "喷火龙",
+    "name_en": "Charizard",
+    "types_cn": [
+      "火",
+      "飞行"
+    ],
+    "types_en": [
+      "fire",
+      "flying"
+    ],
+    "height_m": 1.7,
+    "weight_kg": 90.5,
+    "category": "火焰宝可梦",
+    "desc": "能够喷出猛烈的火焰， 仿佛连岩石都能烤焦。 有时会引发森林火灾。",
+    "accent": null
+  },
+  {
+    "no": 7,
+    "slug": "squirtle",
+    "name_cn": "杰尼龟",
+    "name_en": "Squirtle",
+    "types_cn": [
+      "水"
+    ],
+    "types_en": [
+      "water"
+    ],
+    "height_m": 0.5,
+    "weight_kg": 9.0,
+    "category": "小龟宝可梦",
+    "desc": "当它把长长的脖子缩回 壳里时，会顺势发射出 力道强劲的水枪。",
+    "accent": null
+  },
+  {
+    "no": 9,
+    "slug": "blastoise",
+    "name_cn": "水箭龟",
+    "name_en": "Blastoise",
+    "types_cn": [
+      "水"
+    ],
+    "types_en": [
+      "water"
+    ],
+    "height_m": 1.6,
+    "weight_kg": 85.5,
+    "category": "甲壳宝可梦",
+    "desc": "身体很重，压住对手后 就能让对手昏厥。 遇到危险时会躲进壳里。",
+    "accent": null
+  },
+  {
+    "no": 25,
+    "slug": "pikachu",
+    "name_cn": "皮卡丘",
+    "name_en": "Pikachu",
+    "types_cn": [
+      "电"
+    ],
+    "types_en": [
+      "electric"
+    ],
+    "height_m": 0.4,
+    "weight_kg": 6.0,
+    "category": "鼠宝可梦",
+    "desc": "越是能制造出强大电流的 皮卡丘，脸颊上的囊就越 柔软，同时也越有伸展性。",
+    "accent": null
+  },
+  {
+    "no": 59,
+    "slug": "arcanine",
+    "name_cn": "风速狗",
+    "name_en": "Arcanine",
+    "types_cn": [
+      "火"
+    ],
+    "types_en": [
+      "fire"
+    ],
+    "height_m": 1.9,
+    "weight_kg": 155.0,
+    "category": "传说宝可梦",
+    "desc": "只需要一昼夜时间就能 跑完１００００公里的身影 令许多人为之沉醉。",
+    "accent": null
+  },
+  {
+    "no": 68,
+    "slug": "machamp",
+    "name_cn": "怪力",
+    "name_en": "Machamp",
+    "types_cn": [
+      "格斗"
+    ],
+    "types_en": [
+      "fighting"
+    ],
+    "height_m": 1.6,
+    "weight_kg": 130.0,
+    "category": "怪力宝可梦",
+    "desc": "能够迅速活动４只手臂， 从各个角度毫不停歇地 使出拳击或手刀。",
+    "accent": null
+  },
+  {
+    "no": 94,
+    "slug": "gengar",
+    "name_cn": "耿鬼",
+    "name_en": "Gengar",
+    "types_cn": [
+      "幽灵",
+      "毒"
+    ],
+    "types_en": [
+      "ghost",
+      "poison"
+    ],
+    "height_m": 1.5,
+    "weight_kg": 40.5,
+    "category": "影子宝可梦",
+    "desc": "满月的夜晚，如果影子 自己动起来并露出笑容， 那肯定是耿鬼搞的鬼。",
+    "accent": null
+  },
+  {
+    "no": 131,
+    "slug": "lapras",
+    "name_cn": "拉普拉斯",
+    "name_en": "Lapras",
+    "types_cn": [
+      "水",
+      "冰"
+    ],
+    "types_en": [
+      "water",
+      "ice"
+    ],
+    "height_m": 2.5,
+    "weight_kg": 220.0,
+    "category": "乘载宝可梦",
+    "desc": "头脑聪慧，心地善良的宝可梦。 会一边以优美的声音歌唱， 一边畅游于大海之上。",
+    "accent": null
+  },
+  {
+    "no": 133,
+    "slug": "eevee",
+    "name_cn": "伊布",
+    "name_en": "Eevee",
+    "types_cn": [
+      "一般"
+    ],
+    "types_en": [
+      "normal"
+    ],
+    "height_m": 0.3,
+    "weight_kg": 6.5,
+    "category": "进化宝可梦",
+    "desc": "伊布拥有能够为了 适应周围环境而 改变身体构造的能力。",
+    "accent": null
+  },
+  {
+    "no": 143,
+    "slug": "snorlax",
+    "name_cn": "卡比兽",
+    "name_en": "Snorlax",
+    "types_cn": [
+      "一般"
+    ],
+    "types_en": [
+      "normal"
+    ],
+    "height_m": 2.1,
+    "weight_kg": 460.0,
+    "category": "瞌睡宝可梦",
+    "desc": "每天不吃上４００公斤的食物 心里就不畅快。 吃饱了就会开始睡觉。",
+    "accent": null
+  },
+  {
+    "no": 150,
+    "slug": "mewtwo",
+    "name_cn": "超梦",
+    "name_en": "Mewtwo",
+    "types_cn": [
+      "超能力"
+    ],
+    "types_en": [
+      "psychic"
+    ],
+    "height_m": 2.0,
+    "weight_kg": 122.0,
+    "category": "基因宝可梦",
+    "desc": "超梦的基因几乎和梦幻 完全一样，但是大小和 性格却迥异得让人吃惊。",
+    "accent": null
+  },
+  {
+    "no": 151,
+    "slug": "mew",
+    "name_cn": "梦幻",
+    "name_en": "Mew",
+    "types_cn": [
+      "超能力"
+    ],
+    "types_en": [
+      "psychic"
+    ],
+    "height_m": 0.4,
+    "weight_kg": 4.0,
+    "category": "新种宝可梦",
+    "desc": "用显微镜可以看到 它身上极短极细 且密集的体毛。",
+    "accent": null
+  }
+]
